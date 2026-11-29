@@ -3,7 +3,7 @@
  "ignited": "beat-42",
  "day": "2026-11-29",
  "beats_today": 1,
- "empty_streak": 3,
+ "empty_streak": 4,
  "last": {
   "inbox_len": "41",
   "inbox_max": "38",
@@ -16,14 +16,14 @@
   "issue7_c": "0",
   "qilab5_n": 2500,
   "qilab5_tail": 5884504877,
-  "qlvpub_head": "2de00b7855e7",
+  "qlvpub_head": "5f8e10a0e9ef",
   "quafu": "{\"8BAFA1E022273996\": \"In Queue\", \"8BB169201FA3F5D4\": \"In Queue\", \"8CAEDC103963FC6D\": \"In Queue\"}",
   "drand_day": "1194"
  },
  "ecap_prev": "c5e3f78c6c0de28b8f305e780d353a167fff2aab58b70d500e1ef30498cefa50",
  "ecap_seq": 187,
  "note": "v1.2 dampened 2026-09-07: v1.1 noise-runaway 41 beats in 2h (face-churn as events, cap leaked via state-push races) — 案在账不抹史; counter restarted 6/12",
- "last_run": "2026-11-29T17:23:15Z",
+ "last_run": "2026-11-29T17:33:40Z",
  "event_beats_today": 1,
  "fired_events": {
   "inbox_len": "41",
